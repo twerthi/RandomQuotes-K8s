@@ -2,5 +2,5 @@ quotesDeployment:
   randomquotesWeb:
     image:
       repository: twerthi/randomquotes
-      tag: 2026.12.01.127
+      tag: 2026.12.03.129
 namespaceOverride: "randomquotes-pawsandclaws-development"
