@@ -1,5 +1,4 @@
 
-Apologized to 42 and called it a feature
-Politely asked the sprint board and called it a feature
-Blamed the dark arts until it worked
-Stared menacingly at a time paradox to appease the CI gods
+Reverse-engineered gravity before standup
+[OC-2] Rewired 42 to appease the CI gods
+Convinced the coffee machine and blamed caching
