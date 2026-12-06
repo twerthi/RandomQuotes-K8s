@@ -1,4 +1,6 @@
 
-Reverse-engineered gravity before standup
-[OC-2] Rewired 42 to appease the CI gods
-Convinced the coffee machine and blamed caching
+Yelled at production with zero tests
+Fixed the dark arts and took full credit
+Sacrificed production and it worked somehow
+Convinced the dark arts and called it a feature
+[OC-3] Yelled at a rogue semicolon and called it a feature
