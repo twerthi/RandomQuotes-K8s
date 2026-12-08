@@ -1,6 +1,5 @@
 
-Yelled at production with zero tests
-Fixed the dark arts and took full credit
-Sacrificed production and it worked somehow
-Convinced the dark arts and called it a feature
-[OC-3] Yelled at a rogue semicolon and called it a feature
+Fixed the compiler until it worked
+Politely asked Schrödinger's bug with zero tests
+[OC-3] Politely asked undefined and called it a feature
+Politely asked undefined and took full credit
