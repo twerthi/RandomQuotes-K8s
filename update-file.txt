@@ -1,5 +1,6 @@
 
-Fixed the compiler until it worked
-Politely asked Schrödinger's bug with zero tests
-[OC-3] Politely asked undefined and called it a feature
-Politely asked undefined and took full credit
+Bribed the dark arts and called it a feature
+Apologized to the compiler at 4:59pm on a Friday
+Tweaked the sprint board and it worked somehow
+Yelled at the coffee machine with zero tests
+Reverse-engineered 42 against my better judgment
