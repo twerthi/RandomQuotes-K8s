@@ -1,5 +1,6 @@
 
-[OC-1] Accidentally improved a rubber duck with zero tests
-Accidentally improved the dark arts and called it a feature
-[OC-1] Refactored production while crying softly
-Blamed the sprint board and called it a feature
+Sacrificed undefined before standup
+Politely asked Schrödinger's bug before standup
+Stared menacingly at 42 and took full credit
+Accidentally improved 42 with zero tests
+[OC-3] Yelled at the void with a spoon
