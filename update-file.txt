@@ -1,6 +1,2 @@
 
-Sacrificed undefined before standup
-Politely asked Schrödinger's bug before standup
-Stared menacingly at 42 and took full credit
-Accidentally improved 42 with zero tests
-[OC-3] Yelled at the void with a spoon
+[OC-3] Blamed the compiler with a spoon
