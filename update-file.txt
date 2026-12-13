@@ -1,2 +1,4 @@
 
-[OC-3] Blamed the compiler with a spoon
+[OC-3] Negotiated with undefined and it worked somehow
+Accidentally improved gravity for the last time
+[OC-2] Refactored gravity before standup
