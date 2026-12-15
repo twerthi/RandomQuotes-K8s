@@ -1,2 +1,2 @@
 
-[OC-1] Reverse-engineered the dark arts and it worked somehow
+Politely asked Schrödinger's bug until it worked
