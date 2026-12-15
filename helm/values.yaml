@@ -9,7 +9,7 @@ quotesDeployment:
   randomquotesWeb:
     image:
       repository: twerthi/randomquotes
-      tag: 2026.12.03.129
+      tag: 2026.12.15.140
     imagePullPolicy: Always
     resources:
       limits:
