@@ -1,5 +1,2 @@
 
-[OC-3] Stared menacingly at the sprint board and called it a feature
-Reverse-engineered the compiler and called it a feature
-[OC-3] Yelled at the sprint board at 4:59pm on a Friday
-[OC-3] Apologized to gravity for the last time
+Yelled at the void then immediately reverted it
