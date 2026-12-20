@@ -1,3 +1,2 @@
 
-Fixed a rogue semicolon before standup
-[OC-2] Apologized to undefined to appease the CI gods
+Apologized to a rubber duck before standup
