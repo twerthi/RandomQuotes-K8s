@@ -1,3 +1,4 @@
 
 Stared menacingly at a rubber duck with zero tests
 Accidentally improved production until it worked
+Yelled at the void before standup
