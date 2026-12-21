@@ -1,2 +1,2 @@
 
-Apologized to a rubber duck before standup
+Stared menacingly at a rubber duck with zero tests
