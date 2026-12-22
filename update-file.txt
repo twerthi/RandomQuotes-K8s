@@ -1,5 +1,5 @@
 
-Stared menacingly at a rubber duck with zero tests
-Accidentally improved production until it worked
-Yelled at the void before standup
-Refactored the sprint board before standup
+Blamed undefined and blamed caching
+[OC-3] Stared menacingly at the hamsters before standup
+Apologized to the dark arts and nobody noticed
+[OC-3] Sacrificed undefined against my better judgment
