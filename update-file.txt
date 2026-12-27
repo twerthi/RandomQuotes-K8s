@@ -1,5 +1,2 @@
 
-[OC-3] Rewired a rogue semicolon with a spoon
-Yelled at a rogue semicolon to appease the CI gods
-Yelled at 42 before standup
-Blamed the coffee machine and nobody noticed
+[OC-3] Tweaked the intern and it worked somehow
